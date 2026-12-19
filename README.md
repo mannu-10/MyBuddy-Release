@@ -1,1 +1,1 @@
-# my-buddy-release
+MyBuddy-Release
